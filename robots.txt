@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap:https://e-learning-novri.vercel.app/sitemap.xml
